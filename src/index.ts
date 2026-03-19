@@ -29,7 +29,8 @@ const corsOptions = {
     origin: [
         "http://localhost:5173",            // your dev frontend
         "https://nairalender.vercel.app",   // your production frontend
-        "https://my-portfolio-uchenna-agbu.vercel.app"
+        "https://my-portfolio-uchenna-agbu.vercel.app",
+        "https://www.uchennaagbu.space"
     ],
     credentials: true,
 }
@@ -53,6 +54,10 @@ app.use('/api/v1/email', portfolioRouter);
 
 
 app.use(errorHandler);
+
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
+});
 
 
 export default app;
