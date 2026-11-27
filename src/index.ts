@@ -27,10 +27,11 @@ const app = express();
 
 const corsOptions = {
     origin: [
-        "http://localhost:5173",            // your dev frontend
-        "https://nairalender.vercel.app",   // your production frontend
+        "http://localhost:5173",            // dev frontend
+        "https://nairalender.vercel.app",   // production frontend
         "https://my-portfolio-uchenna-agbu.vercel.app",
-        "https://www.uchennaagbu.space"
+        "https://www.uchennaagbu.space",
+        "https://www.uchennaagbu.online"
     ],
     credentials: true,
 }
